@@ -1,5 +1,14 @@
 # stepful-interview
 
+## Requirements
+
+- Board 12w x 24h
+- Spawn random piece
+- Move L-R and rotate
+- Move every 0.5s
+- Once row is complete, clear and drop others
+- End game
+
 To install dependencies:
 
 ```bash
